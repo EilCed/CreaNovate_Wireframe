@@ -2,7 +2,14 @@
 .navbar {
   padding: 20px !important; 
 }
+.nav-link {
+  margin-left: 60px !important;
+  margin-right: 60px !important;
+}
 .navbar-nav {
-  width: 100%
-  justify-content: space-around !important;
+  margin-left:60px !important;
+}
+
+#Crea{
+  color:#BFCDE0
 }
