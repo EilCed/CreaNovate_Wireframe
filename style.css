@@ -2,3 +2,7 @@
 .navbar {
   padding: 20px !important; 
 }
+.nav-link {
+  margin-left: 15px !important;
+  margin-right: 15px !important;
+}
