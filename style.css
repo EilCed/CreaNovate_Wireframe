@@ -1,4 +1,9 @@
 
+body {
+  background-color: #1E1E1E !important;
+  text-color: white !important;
+}
+
 .navbar {
   padding: 20px !important; 
 }
@@ -23,5 +28,4 @@ h1 {
 h3 {
   font-family: Mada,sans-serif;
   text-align:center;
-  line-height: 1.5;
 }
