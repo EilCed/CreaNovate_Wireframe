@@ -13,3 +13,7 @@
 .Logo {
   
 }
+
+#logo-image {
+  margin-top: 3rem; /* Add spacing above the image */
+}
