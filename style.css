@@ -10,10 +10,18 @@
   margin-left:60px !important;
 }
 
-.Logo {
-  
-}
 
 #logo-image {
-  margin-top: 3rem; /* Add spacing above the image */
+  margin-top: 6rem;
+  margin-bottom:3rem;
+}
+
+h1 {
+  font-family: Kumbh Sans, sans-serif;
+  text-align: center;
+}
+h3 {
+  font-family: Mada,sans-serif;
+  text-align:center;
+  line-height: 20px;
 }
