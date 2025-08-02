@@ -1,11 +1,11 @@
 
 body {
-  background-color:#1E1E1E, !important;
+  background-color:#1E1E1E !important;
   color: white !important;
 }
 body.homePage {
 
-  background-image:linear-gradient (#1E1E1E,#010101)
+  background-image:linear-gradient (red, yellow);
   
 }
 .navbar {
