@@ -1,7 +1,7 @@
 
 body {
-  background-color: #1E1E1E !important;
-  text-color: white !important;
+  background-color: linear-gradient(#1E1E1E,) !important;
+  color: white !important;
 }
 
 .navbar {
